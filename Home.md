@@ -30,8 +30,8 @@ builder.Services.AddControllers();
 var app = builder.Build();//处理传入的 HTTP 请求、运行和监听
 app.UseHttpsRedirection();//将 HTTP 请求重定向到 HTTPS，提高安全性
 app.UseAuthorization();//启用授权中间件，用于处理基于角色的访问控制
-app.MapControllers(); // 映射控制器路由app.Run();// 运行应用并开始监听
-app.Run();  // 启动并阻塞线程，持续监听请求
+app.MapControllers(); // 映射控制器路由
+app.Run();  //运行应用并开始监听
 }
 ```
 ## 主程序中使用DLL的controller
