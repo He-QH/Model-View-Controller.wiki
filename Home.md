@@ -2,7 +2,7 @@
 1. MVC模式将应用程序分为三个核心组件，模型 (Model)———模型代表了应用程序的数据结构以及操作这些数据的逻辑；视图 (View)———视图是用户看到并与之交互的界面。它可以显示模型中的数据，但不处理任何业务逻辑或与数据库的交互；控制器 (Controller)———控制器作为模型和视图之间的中介，监听用户输入（例如点击按钮或提交表单），解释输入并将它们转化为命令发送给模型或视图。
 
 
-
+# Controller
 1. URL的主机名会被自动解析为IP地址
 
 ## Microsoft.AspNetCore.Mvc：
@@ -79,3 +79,4 @@ foreach (var dll in Directory.GetFiles(binPath, "*.dll"))
 
 1. AddApplicationPart：用于向 ApplicationPartManager 添加一个 ApplicationPart。这个过程允许MVC框架识别并加载来自不同程序集的控制器、视图、页面模型等组件。
 
+# SignalR
